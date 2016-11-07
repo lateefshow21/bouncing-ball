@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Bounce</title>
+  <style>
+    body { background: #f0f2f5; height: 100vh; display: flex; justify-content: center; align-items: center; margin: 0; }
+    .ball { width: 50px; height: 50px; background: #8a2be2; border-radius: 50%; animation: bounce 2s infinite; }
+    @keyframes bounce { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-100px); } }
+  </style>
+</head>
+<body>
+  <div class="ball"></div>
+</body>
+</html>
